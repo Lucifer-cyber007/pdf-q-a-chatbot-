@@ -1,0 +1,29 @@
+# FastAPI and server
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# PDF processing
+pypdf2==3.0.1
+
+# ML dependencies (specific versions to avoid conflicts)
+torch==2.1.0
+transformers==4.35.0
+sentence-transformers==2.2.2
+
+# Vector database
+chromadb==0.4.18
+
+# LLM API - UPDATED VERSION
+groq==0.9.0
+
+# Configuration
+python-dotenv==1.0.0
+
+# Data validation
+pydantic==2.5.0
+
+# Additional dependencies
+numpy==1.24.3
+requests==2.31.0
+httpx==0.27.2
