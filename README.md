@@ -232,4 +232,4 @@ MIT License - feel free to use this project for learning and development.
 
 ---
 
-Made with ❤️ for AI/ML interviews and learning
+Made with ❤️ for AI/MLand learning
